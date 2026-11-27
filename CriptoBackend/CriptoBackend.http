@@ -1,0 +1,6 @@
+@CriptoBackend_HostAddress = http://localhost:5277
+
+GET {{CriptoBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
