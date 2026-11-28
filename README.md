@@ -25,3 +25,16 @@ Trabajo final de Programación III. Frontend en Vue 3 (Vite), backend en ASP.NET
 | PATCH | /api/transactions/{id} | Edita los campos enviados (edición manual, sin recalcular) |
 | DELETE | /api/transactions/{id} | Elimina una transacción |
 | GET | /api/portfolio | Cartera actual: cantidad y valor por cripto, y total |
+
+
+## Tecnologías
+- Frontend: Vue 3, Vite y axios (cliente HTTP)
+- Backend: ASP.NET Core (.NET 10), Entity Framework Core y SQL Server
+- API externa: CriptoYa (precios de las criptomonedas)
+
+## Estructura del proyecto
+- `CriptoBackend/Models`: entidad `Transaction` y `AppDbContext`
+- `CriptoBackend/Services`: `CriptoYaService` (consulta de precios)
+- `CriptoBackend/Controllers`: `TransactionsController` y `PortfolioController`
+- `CriptoFrontend/src/components`: `TransactionForm`, `TransactionList`, `TransactionDetail` y `CarteraActual`
+- `CriptoFrontend/src/services/api.js`: llamadas HTTP con axios
